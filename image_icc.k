@@ -1,7 +1,7 @@
 namespace image_icc;
 
 import std;
-import .internal.core;
+import .internal.image_icc_core;
 
 struct IccProfileSpec {
     profile_size: i64 = 128,
@@ -40,8 +40,8 @@ fn convert_profile(sig: const u8[:], req: IccProfileSpec&) -> IccConvertResult {
     return IccConvertResult {
         ok: true,
         rc: 0,
-        x:  core::srgb_to_xyz_x(req.r, req.g, req.b),
-        y:  core::srgb_to_xyz_y(req.r, req.g, req.b),
-        z:  core::srgb_to_xyz_z(req.r, req.g, req.b),
+        x:  image_icc_core::srgb_to_xyz_x(req.r, req.g, req.b),
+        y:  image_icc_core::srgb_to_xyz_y(req.r, req.g, req.b),
+        z:  image_icc_core::srgb_to_xyz_z(req.r, req.g, req.b),
     };
 }

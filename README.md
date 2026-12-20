@@ -1,6 +1,6 @@
 # k-image-icc
 
-K1417 · 色彩配置文件 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1417 · 色彩配置文件 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K ICC v2/v4 色彩配置文件校验与 sRGB->XYZ 定点 3x3 矩阵色彩转换器，校验 acsp 签名、渲染意图(0..3)与色彩空间。
 
@@ -11,7 +11,7 @@ K1417 · 色彩配置文件 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import image_icc;`：
 
 ```sh
-k add kense-labs/k-image-icc --version "^0.1.0"
+k add kense-labs/k-image-icc --version "^0.1.1"
 k lock
 k audit
 ```

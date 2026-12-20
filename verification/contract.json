@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K ICC v2/v4 色彩配置文件校验与 sRGB->XYZ 定点 3x3 矩阵色彩转换器，校验 acsp 签名、渲染意图(0..3)与色彩空间。",
+  "domain": "acsp 签名、渲染意图 0..4、色彩空间与 RGB 通道输入共 40 组 ICC 转换验证。",
+  "mutant": [
+    "    if req.intent < 0 || req.intent > 3 {",
+    "    if req.intent < 0 || req.intent > 4 {"
+  ]
+}

@@ -19,7 +19,7 @@ struct IccConvertResult {
     z:  i64  = 0,
 }
 
-fn icc_diagnostic(rc: i64) -> const u8[:] {
+inline fn icc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_icc_signature"; }
     if rc == 2 { return "invalid_rendering_intent"; }
@@ -27,7 +27,7 @@ fn icc_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn convert_profile(sig: const u8[:], req: IccProfileSpec&) -> IccConvertResult {
+inline fn convert_profile(sig: const u8[:], req: IccProfileSpec&) -> IccConvertResult {
     if sig != "acsp" || req.profile_size < 128 {
         return IccConvertResult { ok: false, rc: 1, .. };
     }
